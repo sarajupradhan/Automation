@@ -40,7 +40,7 @@ public class MainActivityTest {
         onView(withId(R.id.name_input)).perform(typeText("Alex"));
         onView(withId(R.id.email_input)).perform(typeText("alex@example.com"));
         closeSoftKeyboard();
-        onView(withId(R.id.submit_button)).perform(click());
+        onView(withId(R.id.submit_button)).perform(null);
         onView(withId(R.id.result_text)).check(matches(withText(R.string.submit_success)));
         onView(withId(R.id.reset_button)).perform(click());
         onView(withId(R.id.name_input)).check(matches(withText("")));
