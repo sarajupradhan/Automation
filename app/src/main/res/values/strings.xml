@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Automation Training</string>
+    <string name="title">Practice form</string>
+    <string name="name_hint">Name</string>
+    <string name="email_hint">Email</string>
+    <string name="submit">Submit</string>
+    <string name="reset">Reset</string>
+    <string name="initial_result">Fill in the form to practice automation.</string>
+    <string name="name_required">Enter a name.</string>
+    <string name="email_invalid">Enter a valid email address.</string>
+    <string name="submit_success">Form submitted successfully.</string>
+</resources>
